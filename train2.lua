@@ -20,20 +20,20 @@ local Config = {
 	cloneSpeed = 45,          -- studs/s (10 .. 200)
 	cloneScale = 1.00,        -- 0.50 .. 1.50
 	spawnInterval = 1.0,      -- 0.2 .. 3.0 сек
-	maxClones = 6,            -- 1 .. 20
+	maxClones = 1,            -- 1 .. 20
 
 	-- Движение
-	movementType = "Linear",  -- "Linear" | "Curved"
-	curveStrength = 18,       -- 2 .. 60
+	movementType = "Curved",  -- "Linear" | "Curved"
+	curveStrength = 25,       -- 2 .. 60
 	curveDirection = "Random",-- "Random" | "Left" | "Right" | "Up"
 
 	-- Привязка и дальность пропажи
-	targetMode = "LinkedPlayer", -- "LinkedPlayer" | "LinkedParallel" | "CustomBackPoint"
+	targetMode = "CustomBackPoint", -- "LinkedPlayer" | "LinkedParallel" | "CustomBackPoint"
 	despawnDistance = 15,        -- 0 .. 80 студов пролёта после цели
-	backPointOffset = Vector3.new(0, 0, 15), -- X, Y, Z
+	backPointOffset = Vector3.new(0, 0, 40), -- X, Y, Z
 
 	-- Геймплей и кастомизация
-	targetStyle = "PlayerClone", -- "PlayerClone" | "Dummy"
+	targetStyle = "Dummy", -- "PlayerClone" | "Dummy"
 	autoFire = false,            -- зажим ЛКМ для трекинга
 	facePlayer = true,           -- клон всегда смотрит на игрока
 	followLook = false,          -- крутить зону спавна за камерой
